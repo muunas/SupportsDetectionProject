@@ -1,3 +1,4 @@
 pandas
 yahooquery
-argparse
+matplotlib
+mplfinance
